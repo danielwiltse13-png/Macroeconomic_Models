@@ -23,7 +23,7 @@
 
 function[U_ss, N_ss, C_ss, h_ss] = ...
     ss_solve_U( psi, zeta, ...
-    kappa, gamma, Gamma, j, D, G_bar, delta, eta)
+    kappa, gamma, Gamma, j, D, G_bar, delta, eta, f)
 
 %Uncomment for testing
 % f = phi * delta^(1-lambda);

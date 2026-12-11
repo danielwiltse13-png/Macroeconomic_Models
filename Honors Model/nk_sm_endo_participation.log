@@ -1,0 +1,161 @@
+Starting Dynare (version 7.1).
+Calling Dynare with arguments: none
+Starting preprocessing of the model file ...
+Found 29 equation(s).
+Evaluating expressions...
+Computing static model derivatives (order 1).
+Normalizing the static model...
+Finding the optimal block decomposition of the static model...
+7 block(s) found:
+  5 recursive block(s) and 2 simultaneous block(s).
+  the largest simultaneous block has 20 equation(s)
+                                 and 20 feedback variable(s).
+Computing dynamic model derivatives (order 1).
+Normalizing the dynamic model...
+Finding the optimal block decomposition of the dynamic model...
+6 block(s) found:
+  4 recursive block(s) and 2 simultaneous block(s).
+  the largest simultaneous block has 21 equation(s)
+                                 and 18 feedback variable(s).
+Preprocessing completed.
+Preprocessing time: 0h00m00s.
+
+STEADY-STATE RESULTS:
+
+A      		 1
+alpha  		 0.01
+Y      		 0.642924
+C      		 0.431651
+N      		 0.642924
+R      		 1.0101
+b      		 0.385754
+Lambda 		 0.99
+V      		 0.0663114
+Pi     		 1
+tau    		 0.214413
+num    		 1.59124
+den    		 1.90949
+U      		 0.0902368
+u      		 0.0452321
+q      		 0.678687
+f      		 0.49874
+delta  		 0.734861
+w      		 0.813669
+Delta  		 1.2
+chi    		 1
+pstar  		 1
+s      		 0.688156
+h      		 0.337174
+G      		 0.2
+j      		 0.803811
+ps     		 0.00389651
+ui     		 0.0104034
+sub    		 0.000112729
+
+EIGENVALUES:
+         Modulus             Real        Imaginary
+       2.264e-16       -2.264e-16                0
+          0.2792          -0.2792                0
+          0.6694           0.6694                0
+            0.67             0.67                0
+             0.9              0.9                0
+             0.9              0.9                0
+             0.9              0.9                0
+            1.01             1.01                0
+           1.508            1.508                0
+           1.921            1.921                0
+           2.167            2.167                0
+       5.284e+14       -5.284e+14                0
+       9.132e+15        9.132e+15                0
+       2.577e+16       -2.577e+16                0
+       3.239e+17       -3.239e+17                0
+       1.195e+19       -1.195e+19                0
+
+There are 9 eigenvalue(s) larger than 1 in modulus for 9 forward-looking variable(s).
+The order and rank conditions are verified.
+
+
+MODEL SUMMARY
+
+  Number of variables:         29
+  Number of stochastic shocks: 3
+  Number of state variables:   7
+  Number of jumpers:           9
+  Number of static variables:  14
+
+
+MATRIX OF COVARIANCE OF EXOGENOUS SHOCKS
+Variables            epsilon_A      epsilon_G  epsilon_alpha
+epsilon_A             1.000000       0.000000       0.000000
+epsilon_G             0.000000       1.000000       0.000000
+epsilon_alpha         0.000000       0.000000       1.000000
+
+POLICY AND TRANSITION FUNCTIONS
+                                   Y               C              ui             sub               b               N               u              Pi              ps
+Constant                    0.642924        0.431651        0.010403        0.000113        0.385754        0.642924        0.045232        1.000000        0.003897
+A(-1)                       0.104339        0.279890        0.047081       -0.001756        0.558706       -0.474293        0.204698       -1.317541       -0.045325
+N(-1)                      -0.233409        0.125420       -0.082763       -0.003588        0.232091       -0.233409       -0.359838       -0.817251        0.086351
+R(-1)                       0.116290        0.069152       -0.022852        0.000471        0.185381        0.116290       -0.099357        0.456800        0.022381
+b(-1)                       0.304506        0.181076       -0.059838        0.001234        0.485422        0.304506       -0.260167        1.196134        0.058604
+chi(-1)                    -0.039502       -0.185663       -0.042550        0.001462       -0.282574        0.391257       -0.185001        0.619748        0.041089
+G(-1)                       3.154042        1.001540       -0.548061        0.012525       -4.015744        3.154042       -2.382876       11.241364       -0.364464
+alpha(-1)                   0.008387        0.003007       -0.007117        0.010199        0.021721        0.008387       -0.030944       -0.047835       -0.003082
+epsilon_A                   0.001159        0.003110        0.000523       -0.000020        0.006208       -0.005270        0.002274       -0.014639       -0.000504
+epsilon_G                   0.007009        0.002226       -0.001218        0.000028       -0.008924        0.007009       -0.005295        0.024981       -0.000810
+epsilon_alpha               0.000932        0.000334       -0.000791        0.001133        0.002413        0.000932       -0.003438       -0.005315       -0.000342
+
+
+THEORETICAL MOMENTS
+VARIABLE         MEAN  STD. DEV.   VARIANCE
+Y              0.6429     0.0146     0.0002
+C              0.4317     0.0119     0.0001
+ui             0.0104     0.0036     0.0000
+sub            0.0001     0.0026     0.0000
+b              0.3858     0.0431     0.0019
+N              0.6429     0.0113     0.0001
+u              0.0452     0.0158     0.0002
+Pi             1.0000     0.0338     0.0011
+ps             0.0039     0.0033     0.0000
+
+
+
+VARIANCE DECOMPOSITION (in percent)
+           epsilon_A      epsilon_G  epsilon_alpha
+Y              57.35          32.57          10.07
+C              83.57           7.87           8.56
+ui              7.50          32.01          60.49
+sub             0.01           0.01          99.98
+b              33.36          58.74           7.90
+N              28.90          54.30          16.79
+u               7.50          32.01          60.49
+Pi             24.02          71.89           4.10
+ps              8.81          87.64           3.55
+
+
+
+MATRIX OF CORRELATIONS
+Variables          Y        C       ui      sub        b        N        u       Pi       ps
+Y             1.0000   0.8926  -0.5579   0.3059   0.2454   0.3720  -0.5579   0.5194  -0.2547
+C             0.8926   1.0000  -0.3485   0.2642   0.5954  -0.0058  -0.3485   0.1797   0.0531
+ui           -0.5579  -0.3485   1.0000  -0.7630   0.0629  -0.8019   1.0000  -0.5072   0.1481
+sub           0.3059   0.2642  -0.7630   1.0000   0.2647   0.3965  -0.7630  -0.0786   0.0471
+b             0.2454   0.5954   0.0629   0.2647   1.0000  -0.4078   0.0629  -0.3553   0.7463
+N             0.3720  -0.0058  -0.8019   0.3965  -0.4078   1.0000  -0.8019   0.8309  -0.2411
+u            -0.5579  -0.3485   1.0000  -0.7630   0.0629  -0.8019   1.0000  -0.5072   0.1481
+Pi            0.5194   0.1797  -0.5072  -0.0786  -0.3553   0.8309  -0.5072   1.0000  -0.2303
+ps           -0.2547   0.0531   0.1481   0.0471   0.7463  -0.2411   0.1481  -0.2303   1.0000
+
+
+
+COEFFICIENTS OF AUTOCORRELATION
+Order          1       2       3       4       5
+Y         0.8173  0.7462  0.6602  0.5918  0.5295
+C         0.9382  0.8707  0.8010  0.7326  0.6671
+ui        0.8821  0.7275  0.6255  0.5392  0.4705
+sub       0.8997  0.8098  0.7288  0.6559  0.5904
+b         0.9634  0.9169  0.8565  0.7923  0.7273
+N         0.5766  0.4826  0.3597  0.2879  0.2311
+u         0.8821  0.7275  0.6255  0.5392  0.4705
+Pi        0.4416  0.3288  0.1834  0.1083  0.0543
+ps        0.9247  0.8759  0.8100  0.7456  0.6816
+Total computing time : 0h00m10s
