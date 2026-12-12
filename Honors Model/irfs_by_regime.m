@@ -1,7 +1,8 @@
 %IRFs by 
 
-names = {'Y', 'C', 'N', 's', 'b', 'R', 'u', 'Pi', 'ps'};
-shock = 'epsilon_G';
+names = {'Y', 'C', 'N', 'Pi', 'ps', 'b'};
+labels = {'Output', 'Consumption', 'Employment', "Inflation", 'Primary Surplus', 'Government Debt'};
+shock = 'epsilon_alpha';
 
 figure
 tiledlayout(3,3)
@@ -11,13 +12,15 @@ for j = 1:length(names)
     plot(irf1.(f), '-k', 'LineWidth', 1)
     hold on
     plot(irf2.(f), '-r', 'LineWidth', 1)
+    hold on 
+    plot(irf3. (f), '-b', 'LineWidth', 1)
     yline(0, ':b', 'LineWidth',1)
     hold off
-    title(names{j})
+    title(labels{j})
     grid on
 end
 
-%lgd = legend('Active Monetary Passive Fiscal', 'Active Fiscal Passive Monetary');
-%lgd.Layout.Tile = 9;
+lgd = legend('z = 0.17', 'z = 0.2', 'z = 0.25');
+lgd.Layout.Tile = 9;
 
-exportgraphics(gcf, 'irf_G_regimes.pdf')
+exportgraphics(gcf, 'irf_alpha_z_range.pdf')

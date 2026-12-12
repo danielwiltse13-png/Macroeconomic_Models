@@ -793,7 +793,7 @@ M_.params(2) = 1;
 D = M_.params(2);
 M_.params(4) = 0.8;
 b_Y_ratio = M_.params(4);
-M_.params(13) = 0.2;
+M_.params(13) = 0.25;
 z = M_.params(13);
 M_.params(1) = 0.2;
 G_bar = M_.params(1);
@@ -805,9 +805,10 @@ M_.Sigma_e(2, 2) = 1;
 M_.Sigma_e(3, 3) = 1;
 steady;
 oo_.dr.eigval = check(M_,options_,oo_);
+options_.TeX = true;
 options_.irf = 40;
 options_.order = 1;
-var_list_ = {'Y';'C';'ui';'sub';'b';'N';'u';'Pi';'ps'};
+var_list_ = {'Y';'C';'N';'Pi';'ps';'b'};
 [info, oo_, options_, M_] = stoch_simul(M_, options_, oo_, var_list_);
 
 

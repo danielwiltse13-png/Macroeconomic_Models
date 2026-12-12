@@ -64,7 +64,7 @@ gamma = 5;
 xi = 0;
 D = 1; 
 b_Y_ratio = 0.8; 
-z = 0.2;
+z = 0.25;
 G_bar = 0.2;
 
 model; 
@@ -140,7 +140,7 @@ steady;
 check;
 
 
-stoch_simul(order = 1, irf=40) Y, C, ui, sub, b, N, u, Pi, ps;
+stoch_simul(order = 1, irf=40, tex) Y, C, N, Pi, ps, b;
 
 // Command to save an irf: irf1 = oo_.irfs; save irf_ampf irf1
 
