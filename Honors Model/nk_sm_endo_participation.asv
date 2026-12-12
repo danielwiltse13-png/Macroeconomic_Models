@@ -31,7 +31,7 @@ h $h$ (long_name = 'Home Production')
 G $G$ (long_name = 'Government Spending')
 j $j$ (long_name = 'Value of a Home Producer')
 ps $ps$ (long_name = 'Primary Surplus')
-ui $ui$ (long_name = 'Real Unemployment Payouts')
+ui $ui$ (long_name = 'Total UI Payouts')
 sub $sub$ (long_name = 'Subsidy Payout');
 
 
@@ -39,32 +39,33 @@ sub $sub$ (long_name = 'Subsidy Payout');
 varexo epsilon_A epsilon_G epsilon_alpha; 
 
 // Parameters
-parameters D beta b_Y_ratio eta psi phi omega kappa theta xi nu_pi z nu_y sigma_a lambda mu rho_alpha rho_a sigma_alpha Gamma gamma zeta sigma_G rho_G alpha_bar;
-beta = 0.99; // Campolni Gnocchi 2014
+parameters G_bar D beta b_Y_ratio eta psi phi omega kappa theta xi nu_pi z_w_ratio nu_y sigma_a lambda mu rho_alpha rho_a sigma_alpha Gamma gamma zeta sigma_G rho_G alpha_bar;
+beta = 0.99; // 4% Real Return 
 omega = 6; // 20% Markup
 zeta = 0.44; // Campolni 2011
-lambda = 0.4; // Blanchard Diamond 1991
-mu = 0.5; // Campolni 2011
-psi = 0.07; // Hall 1995
-kappa = 0.07; //
-phi = 0.6; // 
+lambda = 0.5; // Baseline
+mu = 0.5; // Hosios Condition
+psi = 0.07; // 
+kappa = 0.12; // Baseline Estimate
+phi = 0.7; // Baseline Estimate 
 eta = 2; // Campolni 2011
-theta = 0.67; // 
+theta = 0.67; 
 sigma_a = 0.01; 
 sigma_alpha = 0.1;
 sigma_G = 0.01; 
 rho_a = 0.9;
-Gamma = 0.02; // 
+Gamma = 0.04; // Baseline informed by Campolni Gnocchi 2014
 rho_alpha = 0.9;
-alpha_bar = 0.01; // Campolni 2011
+alpha_bar = 0; 
 rho_G = 0.9; // Campolni 2011
-nu_y = 0.125; // Campolni 2011
-nu_pi = 0.25; // Campolni 2011
-z = 0.2; // 
-gamma = 5; // Campolni 2011
-xi = 0; // Campolni 201
+nu_y = 0.125; 
+nu_pi = 0.25;
+gamma = 5; 
+xi = 0;
 D = 1; 
-b_Y_ratio = 0.6; // Campolni 2011
+b_Y_ratio = 0.8; 
+z = 0.2;
+G_bar = 0.2;
 
 model; 
 [name = 'Bond Euler'] 1 = Lambda*R/Pi(+1);
@@ -106,7 +107,7 @@ R = (1/beta);
 pstar = 1;
 chi = 1;
 Delta = omega/(omega-1);
-G = 0.2;
+G = G_bar;
 alpha = alpha_bar;
 
 [delta, w, j] =  ss_solve_delta(beta, psi, lambda, mu, zeta, z, kappa, phi, omega, alpha);
